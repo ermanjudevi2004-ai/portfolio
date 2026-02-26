@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manju · dev portfolio</title>
+    <!-- separate CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <h1>Manju</h1>
+            <p class="subhead">2nd year BTech · aspiring software developer</p>
+        </div>
+    </header>
+
+    <nav id="navbar">
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- HOME SECTION with your photo -->
+        <section id="home" class="section">
+            <div class="container home-grid">
+                <div class="home-text">
+                    <h2>Hi, I'm <span class="accent">Manju</span></h2>
+                    <p class="home-desc">Second-year computer science student with a passion for building clean, functional web experiences. I love turning ideas into code.</p>
+                    <a href="#contact" class="btn">Get in touch</a>
+                </div>
+                <div class="home-image">
+                    <!-- Replace 'myphoto.jpg' with your actual image file (e.g., photo.png) -->
+                    <img src="pfp.jpeg" alt="Manju's photo" class="profile-photo">
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section bg-darker">
+            <div class="container">
+                <h2 class="section-title">About me</h2>
+                <div class="about-content">
+                    <p>I'm a second-year BTech student at [Your University], deeply interested in software development and problem solving. I enjoy creating responsive websites and learning new technologies. My journey started with C and Python, and now I'm exploring full‑stack development.</p>
+                    <p>When I'm not coding, I like reading tech blogs, contributing to small open source projects, and playing chess.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Tech stack</h2>
+                <div class="skills-grid">
+                    <div class="skill-card"><i class="fab fa-html5"></i> HTML5</div>
+                    <div class="skill-card"><i class="fab fa-css3-alt"></i> CSS3</div>
+                    <div class="skill-card"><i class="fab fa-js"></i> JavaScript</div>
+                    <div class="skill-card"><i class="fab fa-python"></i> Python</div>
+                    <div class="skill-card"><i class="fas fa-code"></i> C</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section bg-darker">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>Portfolio v1</h3>
+                        <p>Personal portfolio with dark theme – built with HTML/CSS/JS.</p>
+                        <span class="project-tag">HTML</span>
+                        <span class="project-tag">CSS</span>
+                    </div>
+                    <div class="project-card">
+                        <h3>To‑do CLI (Python)</h3>
+                        <p>Command‑line task manager with file storage.</p>
+                        <span class="project-tag">Python</span>
+                    </div>
+                    <div class="project-card">
+                        <h3>Calculator</h3>
+                        <p>A clean, responsive calculator using JavaScript.</p>
+                        <span class="project-tag">JS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION (enhanced with clickable social links) -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Contact me</h2>
+                <div class="contact-enhanced">
+                    <div class="contact-info">
+                        <!-- Email (non-clickable but you can add mailto:) -->
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i> er.manjudevi2004@gmail.com
+                        </div>
+                        <!-- Phone (optional) -->
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i> +91 9991542946
+                        </div>
+                        <!-- GitHub: clickable link, opens in new tab -->
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <a href="https://github.com/ermanjudevi2004-ai" target="_blank" rel="noopener noreferrer">github.com/manju-codes</a>
+                        </div>
+                        <!-- LinkedIn: clickable link, opens in new tab -->
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <a href="https://linkedin.com/in/manju-btech" target="_blank" rel="noopener noreferrer">linkedin.com/in/manju-btech</a>
+                        </div>
+                    </div>
+                    <form id="contactForm" class="contact-form">
+                        <h3>Send a message</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Your message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Send</button>
+                        <p id="formFeedback" class="form-feedback"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Manju – built with HTML, CSS, JavaScript</p>
+        </div>
+    </footer>
+
+    <!-- separate JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
